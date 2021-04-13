@@ -12,7 +12,14 @@ Another Github repo providing support file: https://github.com/filsv/iPhoneOSDev
 
 Solution: https://stackoverflow.com/a/44494828/9814131
 
-## Next: development by hot reload on iOS device
+## Development by hot reload on iOS device
 
 As you succeed building in Xcode, it will auto launch a terminal of development server. While you edit file, it will detect it and reflect change on the iPhone/device.
 
+## UI library
+
+Popular material design library (7K): https://github.com/callstack/react-native-paper
+
+Another popular library (14K): https://github.com/GeekyAnts/NativeBase
+
+Beautiful one (6K) https://github.com/akveo/kittenTricks
