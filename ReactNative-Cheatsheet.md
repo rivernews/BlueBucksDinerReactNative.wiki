@@ -23,3 +23,5 @@ Popular material design library (7K): https://github.com/callstack/react-native-
 Another popular library (14K): https://github.com/GeekyAnts/NativeBase
 
 Beautiful one (6K) https://github.com/akveo/kittenTricks
+
+Curated list of many UI frameworks: https://github.com/jondot/awesome-react-native#ui
